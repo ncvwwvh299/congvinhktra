@@ -1,0 +1,259 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.phandau {
+    background-color: #004e86; 
+    color: white;              
+    display: flex;             
+    justify-content: space-between; 
+    align-items: center;       
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    height: 80px;
+}
+
+.tieude {
+    text-align: center;
+}
+
+.tieude b {
+    font-size: 20px;
+}
+
+.tieude p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.banner-right img {
+    height: 70px;
+    margin-left: 10px;
+}
+.menu {
+    background-color: #2f6f9b;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu ul li {
+    margin: 0 10px;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 15px;
+    display: block;
+}
+
+.menu ul li a:hover {
+    background-color: #004e86;
+    border-radius: 5px;
+}
+
+.slideanh img {
+    width: 100%;
+    height: auto;
+}
+.tinnoibat {
+    padding: 20px;
+    background-color: #f7f7f7;
+}
+
+.tinnoibat h2 {
+    color: #004e86;
+    border-left: 5px solid #004e86;
+    padding-left: 10px;
+}
+.noidung {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.tintrai {
+    width: 70%;
+}
+
+.tinlon img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.tinlon h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+    color: #333;
+}
+
+.tinnho {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.tinnho-item {
+    width: 32%;
+}
+
+.tinnho-item img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.tinnho-item p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+.tinphai {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tinphai img {
+    width: 100%;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+@media (max-width: 768px) {
+    .phandau {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .noidung {
+        flex-direction: column;
+    }
+
+    .tintrai, .tinphai {
+        width: 100%;
+    }
+
+    .tinnho-item {
+        width: 100%;
+    }
+}
+.mutilmedia {
+  background-color: #00365c;
+  color: white;
+  padding: 20px;
+}
+
+.mutilmedia-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid #f9c600;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.mutilmedia-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.mutilmedia-header ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.mutilmedia-header ul li {
+  margin-left: 15px;
+}
+
+.mutilmedia-header ul li a {
+  color: #f9c600;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.mutilmedia-header ul li a:hover {
+  text-decoration: underline;
+}
+
+.mutilmedia-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.mutilmedia-left {
+  width: 60%;
+}
+
+.mutilmedia-left img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.mutilmedia-left h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.mutilmedia-left p {
+  font-size: 14px;
+}
+
+.mutilmedia-right {
+  width: 38%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.video-item {
+  background-color: #004e86;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.video-item img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.video-item p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+.doitac {
+  background-color: white;
+  padding: 20px;
+}
+.doitac img {
+  width: 100%;
+  height: 200px;
+}
+@media (max-width: 768px) {
+  .mutilmedia-content {
+    flex-direction: column;
+  }
+  .mutilmedia-left, .mutilmedia-right {
+    width: 100%;
+  }
+  .doitac-container {
+    flex-direction: column;
+  }
+}
+
+
